@@ -1,0 +1,9 @@
+{
+  "name": "flipkart-hourly-operations-report",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "report": "node src/report.js", "demo": "node src/demo.js" },
+  "engines": { "node": ">=20" },
+  "dependencies": { "playwright": "^1.56.1" }
+}
